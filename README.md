@@ -29,7 +29,7 @@ I use AI development tools to accelerate discovery and implementation, while app
 | 🌐 Product engineering | Build web applications, backend services, and REST API integrations. |
 | 📱 Mobile development | Develop and support Android and iOS apps with React Native and Ionic. |
 | 🧱 Modernization | Improve legacy applications, architecture, reusable components, and maintainability. |
-| 🚀 Delivery | Troubleshoot production issues and support CI/CD, deployments, and mobile releases. |
+| 🚀 Delivery & infrastructure | Troubleshoot production issues; configure third-party hosting, domain binding and Cloudflare DNS, Ubuntu reverse proxies, AWS EC2, and Docker deployments on VPS servers. |
 | 🤖 AI-assisted development | Use AI tools for codebase discovery, implementation, debugging, and refactoring—with review and testing. |
 
 ## 🛠️ Tech stack
@@ -38,7 +38,7 @@ I use AI development tools to accelerate discovery and implementation, while app
 **Backend:** Node.js, Express.js, NestJS, Laravel, PHP, REST APIs, authentication and authorization  
 **Mobile:** React Native, Ionic, Capacitor, Apache Cordova, Android, iOS, native plugin integration  
 **Data:** MySQL, PostgreSQL, database design, stored procedures, query optimization  
-**DevOps & tools:** Git, GitHub, Jenkins, Fastlane, Linux, AWS, cPanel, VPS, CI/CD  
+**DevOps & tools:** Git, GitHub, Jenkins, Fastlane, Linux, third-party hosting, domain and DNS setup, Cloudflare, Ubuntu reverse proxies, AWS EC2, Docker on VPS, cPanel, CI/CD  
 **AI tools:** Claude Code, OpenAI Codex, GitHub Copilot, AI coding agents
 
 ## 💼 Selected work
