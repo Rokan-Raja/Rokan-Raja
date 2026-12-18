@@ -1,75 +1,69 @@
-# Rokan Raja
+<div align="center">
 
-**Product Engineer | Full-Stack & Mobile Application Developer**  
-Building scalable web and mobile applications with modern JavaScript technologies, backend engineering, and AI-assisted development.
+# Hi, I'm Rokan Raja 👋
 
-[Email](mailto:rokanrajadeveloper@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rokan-raja-8a0077225/) · [GitHub](https://github.com/Rokan-Raja) · Tamil Nadu, India
+### Product Engineer · Full-Stack & Mobile Developer
 
-## About
+I build and modernize web, backend, and mobile products with the JavaScript and TypeScript ecosystem.
 
-I'm a Product Engineer with **3.5+ years of professional experience** building, modernizing, and maintaining web and mobile applications. I work across the JavaScript and TypeScript ecosystem—from frontend interfaces to backend APIs and cross-platform mobile apps—and have hands-on experience with integrations, production troubleshooting, deployments, and app releases.
+[![Email](https://img.shields.io/badge/Email-Contact-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rokanrajadeveloper@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rokan-raja-8a0077225/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rokan-Raja)
 
-I use AI development tools to accelerate codebase discovery, implementation, debugging, and refactoring, while relying on engineering judgment, review, and testing to keep the result maintainable.
+📍 Tamil Nadu, India · 🌱 3.5+ years building software products
 
-## What I Do
+</div>
 
-- Build web applications, backend services, and REST API integrations.
-- Develop and maintain Android and iOS apps with React Native and Ionic.
-- Modernize legacy applications and create reusable application architecture.
-- Troubleshoot production issues and improve performance and maintainability.
-- Support mobile releases, CI/CD, and deployment workflows.
-- Apply AI-assisted engineering to practical product development.
+---
 
-## Technical Skills
+## 👨‍💻 About me
+
+I'm a Product Engineer with **3.5+ years of professional experience** building, modernizing, and maintaining web and mobile applications. I work across frontend interfaces, backend APIs, and cross-platform apps, with hands-on experience in integrations, production troubleshooting, deployments, and releases.
+
+I use AI development tools to accelerate discovery and implementation, while applying engineering judgment, review, and testing to keep solutions reliable and maintainable.
+
+## ✨ What I bring
+
+| Focus | What I do |
+| --- | --- |
+| 🌐 Product engineering | Build web applications, backend services, and REST API integrations. |
+| 📱 Mobile development | Develop and support Android and iOS apps with React Native and Ionic. |
+| 🧱 Modernization | Improve legacy applications, architecture, reusable components, and maintainability. |
+| 🚀 Delivery | Troubleshoot production issues and support CI/CD, deployments, and mobile releases. |
+| 🤖 AI-assisted development | Use AI tools for codebase discovery, implementation, debugging, and refactoring—with review and testing. |
+
+## 🛠️ Tech stack
 
 **Frontend:** React, Next.js, Angular, Vue.js, TypeScript, JavaScript, Ionic Angular, Ionic Vue, HTML, CSS, Tailwind CSS, jQuery  
 **Backend:** Node.js, Express.js, NestJS, Laravel, PHP, REST APIs, authentication and authorization  
 **Mobile:** React Native, Ionic, Capacitor, Apache Cordova, Android, iOS, native plugin integration  
 **Data:** MySQL, PostgreSQL, database design, stored procedures, query optimization  
-**DevOps & Tools:** Git, GitHub, Jenkins, Fastlane, Linux, AWS, cPanel, VPS, CI/CD  
-**AI-assisted development:** Claude Code, OpenAI Codex, GitHub Copilot, AI coding agents, debugging, refactoring, and automation
+**DevOps & tools:** Git, GitHub, Jenkins, Fastlane, Linux, AWS, cPanel, VPS, CI/CD  
+**AI tools:** Claude Code, OpenAI Codex, GitHub Copilot, AI coding agents
 
-## Selected Project Work
+## 💼 Selected work
 
-Client and internal project names, links, and identifying details are omitted to respect NDA requirements. The following summaries describe the work without disclosing confidential information.
+*Client and internal project names, links, and identifying details are omitted to respect NDA requirements.*
 
-### Enterprise business applications
-Built and maintained business workflows, reusable UI components, and API integrations.  
-*Vue.js · JavaScript · REST APIs*
+| Project area | Contribution | Technologies |
+| --- | --- | --- |
+| 🏢 Enterprise business applications | Built business workflows, reusable UI components, and API integrations. | Vue.js · JavaScript · REST APIs |
+| 📲 Cross-platform mobile apps | Developed and supported Android/iOS apps, native integrations, production fixes, and releases. | Ionic · Angular · Cordova · Capacitor |
+| 🔄 Mobile app modernization | Contributed to migrating a legacy Ionic app to React Native, including app structure and API services. | React Native · TypeScript · REST APIs |
+| 🛒 E-commerce platform | Worked on e-commerce features, order management, CRUD workflows, and transaction-related functionality. | JavaScript · Vue.js · REST APIs |
+| 🙌 Employee engagement | Developed features for missions, news, timelines, and activity workflows. | Ionic · Angular · JavaScript |
+| 🧭 Website modernization | Contributed to frontend analysis, migration planning, and reusable components with browser automation and AI-assisted workflows. | React · Next.js · Vue.js · Playwright |
+| 🧠 AI calling platform concept | Designed organization and agent management, credit packages, transactions, role-based access, and payment integration. | Laravel · React · TypeScript · MySQL · PostgreSQL |
 
-### Cross-platform mobile applications
-Developed and supported Android and iOS apps, integrated APIs and native plugins, resolved production issues, and handled releases.  
-*Ionic · Angular · Cordova · Capacitor*
+## 🤖 Engineering with AI
 
-### Legacy mobile application modernization
-Contributed to migrating a legacy Ionic application to React Native, including application structure, reusable components, and API service layers.  
-*React Native · TypeScript · REST APIs*
+I use Claude Code, OpenAI Codex, and GitHub Copilot for codebase analysis, architecture planning, implementation, debugging, refactoring, documentation, and automation. AI supports my work; I review and test changes to ensure they fit the product and codebase.
 
-### Enterprise e-commerce platform
-Worked on e-commerce features, order management, CRUD workflows, API integrations, and transaction-related functionality.  
-*JavaScript · Vue.js · REST APIs · Database integration*
+## 🤝 Opportunities
 
-### Employee engagement platform
-Developed employee-facing features for missions, news, timelines, and activity workflows.  
-*Ionic · Angular · JavaScript · REST APIs*
+I'm open to suitable **full-time, remote opportunities** with product-focused teams—especially Product Engineer, Full-Stack Developer, Frontend Engineer, React Developer, Node.js Developer, and React Native Developer roles. I'm interested in modern JavaScript/TypeScript products, system design, architecture, and product ownership.
 
-### Enterprise website modernization
-Contributed to frontend analysis, migration planning, and reusable component development with browser automation and AI-assisted workflows.  
-*React · Next.js · Vue.js · JavaScript · Playwright*
-
-### AI calling platform administration concept
-Designed and developed concepts for organization and AI-agent management, credit packages, transaction workflows, role-based access, and payment integration.  
-*Laravel · PHP · React · TypeScript · MySQL · PostgreSQL*
-
-## Engineering with AI
-
-I use Claude Code, OpenAI Codex, and GitHub Copilot as part of my development workflow for codebase analysis, architecture planning, implementation, debugging, refactoring, documentation, and automation. AI supports my work; I review and test changes to ensure they fit the product and codebase.
-
-## Opportunities
-
-I'm open to suitable **full-time, remote opportunities** with product-focused teams, including Product Engineer, Full-Stack Developer, Frontend Engineer, React Developer, Node.js Developer, and React Native Developer roles. I'm especially interested in modern JavaScript/TypeScript products, system design, architecture, and product ownership.
-
-## Contact
+## 📬 Get in touch
 
 - **Email:** [rokanrajadeveloper@gmail.com](mailto:rokanrajadeveloper@gmail.com)
 - **LinkedIn:** [rokan-raja](https://www.linkedin.com/in/rokan-raja-8a0077225/)
